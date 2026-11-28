@@ -1,10 +1,9 @@
-﻿/* ================= RESET E VARIÁVEIS DE COR ================= */
+/* ================= RESET E VARIÁVEIS DE COR ================= */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
 
 @font-face {
   font-family: 'fonte_logo';
@@ -15,12 +14,12 @@
 }
 
 :root {
-  --purple-main: #9b1b66;       /* Roxo/magenta principal das faixas e topo */
+  --purple-main: #8A1554;       /* Vinho profundo editorial (faixas e topo) */
   --purple-dark: #2a0419;       /* Sombra escura dos cards */
-  --pink-bg: #ffbde9;           /* Rosa pastel de fundo das seções */
-  --salmon-accent: #ff5f4d;     /* Salmão/coral da sombra do topo e títulos */
-  --title-coral: #ff5f4d;       /* Coral rosado dos títulos das seções */
-  --text-dark: #4a2c3a;         /* Vinho escuro para leitura suave */
+  --pink-bg: #F2E8DF;           /* Areia Quente de fundo das seções */
+  --salmon-accent: #E04F26;     /* Laranja vibrante da sombra do topo e títulos */
+  --title-coral: #E04F26;       /* Laranja vibrante dos títulos das seções */
+  --text-dark: #1E1E1E;         /* Preto carvão (APENAS para textos em fundos claros) */
   --white: #ffffff;
 }
 
@@ -114,12 +113,14 @@ a {
 
 .nav-list a:hover {
   opacity: 1;
-  color: var(--salmon-accent);
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 6px;
 }
 
 .nav-list a.active {
   opacity: 1;
-  color: var(--salmon-accent);
+  color: var(--white);
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 6px;
@@ -253,7 +254,7 @@ a {
 }
 
 .btn-solid-purple {
-  background-color: var(--purple-main);
+  background-color: #E04F26;
   color: var(--white);
   font-size: 1.08rem;
   font-weight: 500;
@@ -265,7 +266,7 @@ a {
 }
 
 .btn-solid-purple:hover {
-  background-color: #7d1452;
+  background-color: #C43E18;
 }
 
 .btn-outline-purple {
@@ -647,17 +648,18 @@ a {
 
 .btn-post-contact {
   display: inline-block;
-  color: var(--title-coral);
-  border: 1.5px solid var(--title-coral);
+  color: var(--white);
+  border: 1.5px solid #E04F26;
   border-radius: 50px;
   padding: 9px 32px;
   font-size: 0.98rem;
   font-weight: 500;
-  background-color: transparent;
+  background-color: #E04F26;
 }
 
 .btn-post-contact:hover {
-  background-color: var(--title-coral);
+  background-color: #C43E18;
+  border-color: #C43E18;
   color: var(--white);
 }
 
@@ -838,9 +840,9 @@ a {
 
 .script-greeting {
   display: block;
-  font-family: 'Great Vibes', cursive;
+  font-family: 'fonte_logo', cursive;
   color: var(--salmon-accent);
-  font-size: 4.65rem;
+  font-size: 11rem;
   line-height: 0.95;
   margin-bottom: 6px;
   margin-left: 9px;
@@ -898,7 +900,7 @@ a {
   left: -4.5%;
   width: 113%;
   height: 97%;
-  background-color: #f46352;
+  background-color: #E04F26;
   border-radius: 45% 55% 48% 52% / 50% 48% 52% 50%;
   transform: rotate(19deg);
   z-index: 1;
@@ -911,7 +913,7 @@ a {
   left: 32%;
   width: 36%;
   height: 26%;
-  background-color: #f46352;
+  background-color: #E04F26;
   border-radius: 50%;
   transform: rotate(-12deg);
   z-index: 1;
@@ -1336,7 +1338,7 @@ a {
 }
 
 .papo-amor-title {
-  color: var(--salmon-accent);
+  color: var(--white);
   font-size: 3.525rem;
   font-weight: 700;
   line-height: 1.15;
@@ -1357,12 +1359,13 @@ a {
 .blog-card-preview {
   display: flex;
   flex-direction: column;
+  background-color: #FAF5F0; /* Creme Papel */
 }
 
 .blog-card-link {
   display: flex;
   flex-direction: column;
-  color: var(--white);
+  color: var(--text-dark);
 }
 
 .blog-card-link:hover .blog-card-image img {
@@ -1386,28 +1389,31 @@ a {
 }
 
 .blog-card-title {
-  color: var(--white);
+  color: var(--text-dark);
   font-size: 1.23rem;
   font-weight: 700;
   line-height: 1.32;
   margin-bottom: 15px;
+  padding: 0 21px;
 }
 
 .blog-card-excerpt {
-  color: var(--white);
+  color: var(--text-dark);
   font-size: 0.975rem;
   font-weight: 400;
   line-height: 1.46;
   margin-bottom: 21px;
+  padding: 0 21px;
 }
 
 .blog-card-meta {
   display: flex;
   flex-direction: column;
-  color: var(--white);
+  color: var(--text-dark);
   font-size: 0.93rem;
   line-height: 1.4;
   opacity: 0.95;
+  padding: 0 21px 21px;
 }
 
 .blog-pagination {
@@ -1421,14 +1427,14 @@ a {
 .blog-pagination .page-arrow {
   background: none;
   border: none;
-  color: var(--white);
+  color: var(--text-dark);
   font-size: 1.17rem;
   cursor: pointer;
   padding: 3px 6px;
 }
 
 .blog-pagination .page-num {
-  color: var(--white);
+  color: var(--text-dark);
   font-size: 1.08rem;
   font-weight: 400;
   opacity: 0.75;
@@ -1538,7 +1544,7 @@ a {
   right: 33px;
   width: 81px;
   height: 81px;
-  background-color: #25d366;
+  background-color: #E04F26;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -1554,7 +1560,25 @@ a {
 
 .whatsapp-float:hover {
   transform: scale(1.08);
-  background-color: #20ba5a;
+  background-color: #C43E18;
+}
+
+/* ================= TRAVA DE CONTRASTE: TEXTO BRANCO EM FUNDO VINHO ================= */
+.psico-anxiety-section :is(h1, h2, h3, h4, p, li, strong, em),
+.psico-method-section :is(h1, h2, h3, h4, p, li, strong, em),
+.psico-faq-section :is(h1, h2, h3, h4, p, li, strong, em),
+.hero-title-box :is(h1, h2, h3, h4, p, li, strong, em),
+.contact-box-left :is(h1, h2, h3, h4, p, li, strong, em),
+.question-card :is(h1, h2, h3, h4, p, li, strong, em),
+.about-highlight-box :is(h1, h2, h3, h4, p, li, strong, em),
+.history-purple-card :is(h1, h2, h3, h4, p, li, strong, em),
+.formation-purple-box :is(h1, h2, h3, h4, p, li, strong, em),
+.sense-box :is(h1, h2, h3, h4, p, li, strong, em),
+.post-content-purple-box :is(h1, h2, h3, h4, p, li, strong, em),
+.post-hero-banner :is(h1, h2, h3, h4, p, li, strong, em),
+.papo-amor-banner :is(h1, h2, h3, h4, p, li, strong, em),
+.footer-bar :is(h1, h2, h3, h4, p, li, strong, em) {
+  color: var(--white);
 }
 
 /* ================= RESPONSIVIDADE (TABLET E CELULAR) ================= */
