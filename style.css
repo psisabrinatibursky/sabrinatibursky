@@ -336,17 +336,19 @@ a {
 
 /* ================= PÁGINA DE CONTATO ================= */
 .contact-main-section {
-  background-color: var(--pink-bg);
+  background-color: var(--purple-main);
+  color: var(--white);
   padding: 75px 0 165px;
 }
 
 .contact-page-title {
+  color: var(--white);
   margin-bottom: 33px;
 }
 
 .contact-intro-text {
   font-size: 1.1rem;
-  color: #4a2c3a;
+  color: var(--white);
   line-height: 1.6;
   max-width: 1290px;
   margin-bottom: 68px;
@@ -361,8 +363,8 @@ a {
 
 .contact-box-left {
   flex: 1.2;
-  background-color: var(--purple-main);
-  color: var(--white);
+  background-color: #FAF5F0;
+  color: #1E1E1E;
   padding: 39px 45px;
   box-shadow: -12px 12px 0px var(--salmon-accent);
 }
@@ -383,14 +385,14 @@ a {
 }
 
 .contact-email-link {
-  color: var(--text-dark);
+  color: var(--white);
   font-size: 1.2rem;
   font-weight: 500;
 }
 
 .contact-email-link:hover {
   text-decoration: underline;
-  color: var(--purple-main);
+  color: var(--white);
 }
 
 .contact-social-icons {
@@ -400,7 +402,7 @@ a {
 }
 
 .contact-social-icons a {
-  color: var(--text-dark);
+  color: var(--white);
   display: flex;
   align-items: center;
 }
@@ -411,7 +413,7 @@ a {
 }
 
 .contact-social-icons a:hover {
-  color: var(--purple-main);
+  color: var(--white);
   transform: scale(1.1);
 }
 
@@ -738,7 +740,8 @@ a {
 }
 /* ================= QUESTÕES DO CONSULTÓRIO ================= */
 .questions-section {
-  background-color: var(--pink-bg);
+  background-color: var(--purple-main);
+  color: var(--white);
   padding: 72px 0 102px;
 }
 
@@ -772,7 +775,7 @@ a {
 }
 
 .question-card-title {
-  color: #c94c7c;
+  color: var(--white);
   font-size: 1.32rem;
   font-weight: 600;
   margin-bottom: 9px;
@@ -982,7 +985,7 @@ a {
   background-color: var(--purple-main);
   color: var(--white);
   padding: 27px 27px 24px;
-  box-shadow: 11px 11px 0px var(--purple-dark);
+  box-shadow: -10px 10px 0px #E04F26;
 }
 
 .history-purple-card p {
@@ -1025,7 +1028,8 @@ a {
 }
 
 .formation-section {
-  background-color: var(--pink-bg);
+  background-color: var(--purple-main);
+  color: var(--white);
   padding: 81px 0 96px;
 }
 
@@ -1095,8 +1099,8 @@ a {
 
 /* ================= PÁGINA PSICOTERAPIA: SEÇÕES ESPECÍFICAS ================= */
 .psico-anxiety-section {
-  background-color: var(--purple-main);
-  color: var(--white);
+  background-color: var(--pink-bg);
+  color: #1E1E1E;
   padding: 75px 0 69px;
 }
 
@@ -1115,7 +1119,8 @@ a {
 }
 
 .psico-sense-section {
-  background-color: var(--pink-bg);
+  background-color: var(--purple-main);
+  color: var(--white);
   padding: 75px 0 90px;
 }
 
@@ -1190,8 +1195,8 @@ a {
 }
 
 .psico-method-section {
-  background-color: var(--purple-main);
-  color: var(--white);
+  background-color: var(--pink-bg);
+  color: #1E1E1E;
   padding: 72px 0 69px;
 }
 
@@ -1236,8 +1241,8 @@ a {
 }
 
 .psico-faq-section {
-  background-color: var(--purple-main);
-  color: var(--white);
+  background-color: var(--pink-bg);
+  color: #1E1E1E;
   padding: 78px 0 84px;
 }
 
@@ -1249,7 +1254,8 @@ a {
 }
 
 .faq-box {
-  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  background-color: #FAF5F0;
+  border: 1.5px solid #8A1554;
   border-radius: 6px;
   padding: 27px 30px;
 }
@@ -1266,7 +1272,7 @@ a {
   font-size: 1.2rem;
   font-weight: 600;
   margin-bottom: 12px;
-  color: var(--white);
+  color: #8A1554;
 }
 
 .faq-box p {
@@ -1283,7 +1289,7 @@ a {
 
 /* ================= SEÇÃO 4 (INDEX): DEPOIMENTOS (PRINTS RECORTADOS) ================= */
 .testimonials-section {
-  background-color: var(--purple-main);
+  background-color: var(--pink-bg);
   padding: 72px 0 39px;
 }
 
@@ -1322,6 +1328,7 @@ a {
   border-radius: 6px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
   background-color: #FAF5F0; /* Creme Papel nos balões */
+  border: 1.5px solid #8A1554;
 }
 
 .testimonials-btn-wrapper {
@@ -1329,26 +1336,26 @@ a {
   margin: 36px 0 33px;
 }
 
-/* Título laranja e botões em branco sobre o vinho dos depoimentos */
+/* Título vinho e botões vinho sobre a areia dos depoimentos */
 .testimonials-section :is(h1, h2, .section-title, .salmon-section-title) {
-  color: #E04F26;
+  color: #8A1554;
 }
 
 .testimonials-section :is(.btn-outline-purple, .btn-outline-white) {
   background-color: transparent;
-  color: var(--white);
-  border: 1.5px solid var(--white);
+  color: #8A1554;
+  border: 1.5px solid #8A1554;
 }
 
 .testimonials-section :is(.btn-outline-purple, .btn-outline-white):hover {
-  background-color: var(--white);
-  color: var(--purple-main);
+  background-color: #8A1554;
+  color: var(--white);
 }
 
 .testimonials-disclaimer {
   text-align: center;
   font-size: 0.87rem;
-  color: var(--white);
+  color: #1E1E1E;
   opacity: 0.9;
 }
 
@@ -1382,6 +1389,7 @@ a {
   display: flex;
   flex-direction: column;
   background-color: #FAF5F0; /* Creme Papel */
+  box-shadow: -8px 8px 0px #E04F26;
 }
 
 .blog-card-link {
@@ -1586,11 +1594,7 @@ a {
 }
 
 /* ================= TRAVA DE CONTRASTE: TEXTO BRANCO EM FUNDO VINHO ================= */
-.psico-anxiety-section :is(h1, h2, h3, h4, p, li, strong, em),
-.psico-method-section :is(h1, h2, h3, h4, p, li, strong, em),
-.psico-faq-section :is(h1, h2, h3, h4, p, li, strong, em),
 .hero-title-box :is(h1, h2, h3, h4, p, li, strong, em),
-.contact-box-left :is(h1, h2, h3, h4, p, li, strong, em),
 .about-highlight-box :is(h1, h2, h3, h4, p, li, strong, em),
 .history-purple-card :is(h1, h2, h3, h4, p, li, strong, em),
 .post-content-purple-box :is(h1, h2, h3, h4, p, li, strong, em),
@@ -1624,6 +1628,90 @@ a {
 .question-card :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple):hover,
 .formation-purple-box :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple):hover,
 .sense-box :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple):hover {
+  background-color: #C43E18;
+  border-color: #C43E18;
+  color: var(--white);
+}
+
+/* ================= SEÇÕES VINHO: TÍTULOS EM BRANCO, BOTÕES COM BORDA BRANCA ================= */
+.questions-section :is(.section-title, .salmon-section-title),
+.psico-sense-section :is(.section-title, .salmon-section-title, .sense-title),
+.formation-section :is(.section-title, .salmon-section-title, .formation-title),
+.contact-main-section :is(.section-title, .salmon-section-title, .contact-page-title) {
+  color: var(--white);
+}
+
+.formation-section .btn-outline-purple,
+.psico-sense-section .btn-outline-purple,
+.questions-section .btn-outline-purple,
+.contact-main-section .btn-outline-purple {
+  background-color: transparent;
+  color: var(--white);
+  border: 1.5px solid var(--white);
+}
+
+.formation-section .btn-outline-purple:hover,
+.psico-sense-section .btn-outline-purple:hover,
+.questions-section .btn-outline-purple:hover,
+.contact-main-section .btn-outline-purple:hover {
+  background-color: var(--white);
+  color: var(--purple-main);
+}
+
+/* ================= SEÇÕES AREIA: TÍTULOS VINHO, TEXTOS CARVÃO, BOTÕES VINHO ================= */
+.psico-anxiety-section :is(h1, h2, h3, h4, .section-title, .salmon-section-title),
+.psico-method-section :is(h1, h2, h3, h4, .section-title, .salmon-section-title),
+.psico-faq-section :is(h1, h2, h3, h4, .section-title, .salmon-section-title) {
+  color: #8A1554;
+}
+
+.psico-anxiety-section :is(p, li, strong, em),
+.psico-method-section :is(p, li, strong, em),
+.psico-faq-section :is(p, li, strong, em) {
+  color: #1E1E1E;
+}
+
+.psico-anxiety-section .btn-outline-white,
+.psico-method-section .btn-outline-white,
+.psico-faq-section .btn-outline-white {
+  background-color: transparent;
+  color: #8A1554;
+  border: 1.5px solid #8A1554;
+}
+
+.psico-anxiety-section .btn-outline-white:hover,
+.psico-method-section .btn-outline-white:hover,
+.psico-faq-section .btn-outline-white:hover {
+  background-color: #8A1554;
+  color: var(--white);
+}
+
+/* "Sobre mim" da Home: caixa de destaque em areia (na página Sobre mim ela segue vinho) */
+.about-section:not(.about-page-hero) .about-highlight-box {
+  background-color: var(--pink-bg);
+  color: #8A1554;
+}
+
+.about-section:not(.about-page-hero) .about-highlight-box :is(h1, h2, h3, h4, p) {
+  color: #8A1554;
+}
+
+/* ================= CONTATO: CAIXA CLARA (CREME PAPEL) ================= */
+.contact-main-section .contact-box-left :is(h1, h2, h3, h4, h5, h6) {
+  color: #8A1554;
+}
+
+.contact-main-section .contact-box-left :is(p, li, span, strong, em, small) {
+  color: #1E1E1E;
+}
+
+.contact-main-section .contact-box-left :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple) {
+  background-color: #E04F26;
+  color: var(--white);
+  border: 1.5px solid #E04F26;
+}
+
+.contact-main-section .contact-box-left :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple):hover {
   background-color: #C43E18;
   border-color: #C43E18;
   color: var(--white);
