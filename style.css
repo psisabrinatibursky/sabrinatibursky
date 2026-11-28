@@ -783,10 +783,11 @@ a {
 }
 
 .question-card {
-  background-color: var(--purple-main);
-  color: var(--white);
+  background-color: #FAF5F0;
+  color: #1E1E1E;
   padding: 30px 33px 27px;
-  box-shadow: 11px 11px 0px var(--purple-dark);
+  border: 2px solid #8A1554;
+  box-shadow: -8px 8px 0px #E04F26;
 }
 
 .question-card p {
@@ -804,7 +805,8 @@ a {
 .btn-card {
   display: inline-block;
   color: var(--white);
-  border: 1.5px solid var(--white);
+  background-color: #E04F26;
+  border: 1.5px solid #E04F26;
   border-radius: 50px;
   padding: 6px 39px;
   font-size: 1.05rem;
@@ -812,8 +814,9 @@ a {
 }
 
 .btn-card:hover {
-  background-color: var(--white);
-  color: var(--purple-main);
+  background-color: #C43E18;
+  border-color: #C43E18;
+  color: var(--white);
 }
 
 /* ================= SEÇÃO SOBRE ("PRAZER, SOU SABRINA") ================= */
@@ -1067,10 +1070,11 @@ a {
 }
 
 .formation-purple-box {
-  background-color: var(--purple-main);
-  color: var(--white);
+  background-color: #FAF5F0;
+  color: #1E1E1E;
   padding: 36px 39px;
-  box-shadow: -12px 12px 0px var(--salmon-accent);
+  border: 2px solid #8A1554;
+  box-shadow: -8px 8px 0px #E04F26;
   margin-bottom: 39px;
 }
 
@@ -1128,10 +1132,11 @@ a {
 
 .sense-box {
   flex: 1.1;
-  background-color: var(--purple-main);
-  color: var(--white);
+  background-color: #FAF5F0;
+  color: #1E1E1E;
   padding: 33px 36px 30px;
-  box-shadow: -11px 11px 0px var(--salmon-accent);
+  border: 2px solid #8A1554;
+  box-shadow: -8px 8px 0px #E04F26;
 }
 
 .sense-list {
@@ -1278,7 +1283,7 @@ a {
 
 /* ================= SEÇÃO 4 (INDEX): DEPOIMENTOS (PRINTS RECORTADOS) ================= */
 .testimonials-section {
-  background-color: var(--pink-bg);
+  background-color: var(--purple-main);
   padding: 72px 0 39px;
 }
 
@@ -1316,6 +1321,7 @@ a {
   display: block;
   border-radius: 6px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  background-color: #FAF5F0; /* Creme Papel nos balões */
 }
 
 .testimonials-btn-wrapper {
@@ -1323,10 +1329,26 @@ a {
   margin: 36px 0 33px;
 }
 
+/* Título laranja e botões em branco sobre o vinho dos depoimentos */
+.testimonials-section :is(h1, h2, .section-title, .salmon-section-title) {
+  color: #E04F26;
+}
+
+.testimonials-section :is(.btn-outline-purple, .btn-outline-white) {
+  background-color: transparent;
+  color: var(--white);
+  border: 1.5px solid var(--white);
+}
+
+.testimonials-section :is(.btn-outline-purple, .btn-outline-white):hover {
+  background-color: var(--white);
+  color: var(--purple-main);
+}
+
 .testimonials-disclaimer {
   text-align: center;
   font-size: 0.87rem;
-  color: #5c3547;
+  color: var(--white);
   opacity: 0.9;
 }
 
@@ -1569,15 +1591,41 @@ a {
 .psico-faq-section :is(h1, h2, h3, h4, p, li, strong, em),
 .hero-title-box :is(h1, h2, h3, h4, p, li, strong, em),
 .contact-box-left :is(h1, h2, h3, h4, p, li, strong, em),
-.question-card :is(h1, h2, h3, h4, p, li, strong, em),
 .about-highlight-box :is(h1, h2, h3, h4, p, li, strong, em),
 .history-purple-card :is(h1, h2, h3, h4, p, li, strong, em),
-.formation-purple-box :is(h1, h2, h3, h4, p, li, strong, em),
-.sense-box :is(h1, h2, h3, h4, p, li, strong, em),
 .post-content-purple-box :is(h1, h2, h3, h4, p, li, strong, em),
 .post-hero-banner :is(h1, h2, h3, h4, p, li, strong, em),
 .papo-amor-banner :is(h1, h2, h3, h4, p, li, strong, em),
 .footer-bar :is(h1, h2, h3, h4, p, li, strong, em) {
+  color: var(--white);
+}
+
+/* ================= CARDS CLAROS (CREME PAPEL): TÍTULO VINHO, TEXTO CARVÃO, BOTÃO LARANJA ================= */
+.question-card :is(h1, h2, h3, h4, h5, h6, .question-card-title),
+.formation-purple-box :is(h1, h2, h3, h4, h5, h6),
+.sense-box :is(h1, h2, h3, h4, h5, h6) {
+  color: #8A1554;
+}
+
+.question-card :is(p, li, span, strong, em, small),
+.formation-purple-box :is(p, li, span, strong, em, small),
+.sense-box :is(p, li, span, strong, em, small) {
+  color: #1E1E1E;
+}
+
+.question-card :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple),
+.formation-purple-box :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple),
+.sense-box :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple) {
+  background-color: #E04F26;
+  color: var(--white);
+  border: 1.5px solid #E04F26;
+}
+
+.question-card :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple):hover,
+.formation-purple-box :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple):hover,
+.sense-box :is(.btn-card, .btn-outline-white, .btn-outline-purple, .btn-solid-purple):hover {
+  background-color: #C43E18;
+  border-color: #C43E18;
   color: var(--white);
 }
 
