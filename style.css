@@ -1130,7 +1130,7 @@ a {
 
 .sense-grid {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 54px;
 }
@@ -1159,15 +1159,18 @@ a {
 }
 
 .sense-image-col {
-  flex: 0.9;
+  flex: 0.95;
   display: flex;
   justify-content: center;
 }
 
 .sense-image-col img {
   width: 100%;
-  max-width: 510px;
-  height: auto;
+  max-width: 490px;
+  aspect-ratio: 1 / 1.03;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 63% 37% 55% 45% / 58% 45% 55% 42%;
   display: block;
 }
 
@@ -2077,12 +2080,12 @@ a {
     display: contents; /* Libera a imagem para subir antes do título */
   }
 
-  .sense-image-col {
+.sense-image-col {
     order: 1;
     width: 100%;
-    margin-bottom: 24px;
+    max-width: 340px;
+    margin: 0 auto 24px;
   }
-
   .sense-title {
     order: 2;
     margin-bottom: 24px !important;
