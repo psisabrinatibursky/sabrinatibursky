@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400;700&display=swap');
 
-/* ================= RESET E VARIÁVEIS DE COR ================= */
+/* ================= RESET E VARIÁVEIS DE COR E TIPOGRAFIA ================= */
 * {
   margin: 0;
   padding: 0;
@@ -15,6 +15,12 @@
   --title-coral: #E04F26;       /* Laranja vibrante dos títulos das seções */
   --text-dark: #1E1E1E;         /* Preto carvão (APENAS para textos em fundos claros) */
   --white: #ffffff;
+
+  /* Padrão único para textos gerais em todo o site */
+  --font-body: 'Poppins', sans-serif;
+  --text-size-base: 1.0625rem;  /* 17px no desktop */
+  --text-weight-base: 400;      /* Peso uniforme em todas as seções */
+  --text-line-height: 1.55;
 }
 
 html {
@@ -23,10 +29,12 @@ html {
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: var(--text-dark);
   background-color: var(--white);
-  line-height: 1.55;
   padding-top: 96px;
   overflow-x: hidden;
 }
@@ -233,10 +241,12 @@ a {
 }
 
 .hero-text {
-  font-size: 1.11rem;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: #5a3a47;
   margin-bottom: 21px;
-  line-height: 1.5;
 }
 
 .hero-buttons {
@@ -341,9 +351,11 @@ a {
 }
 
 .contact-intro-text {
-  font-size: 1.1rem;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: var(--white);
-  line-height: 1.6;
   max-width: 1290px;
   margin-bottom: 68px;
 }
@@ -486,10 +498,11 @@ a {
 }
 
 .blog-page-card-excerpt {
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: #333333;
-  font-size: 0.99rem;
-  font-weight: 400;
-  line-height: 1.48;
   margin-bottom: 18px;
 }
 
@@ -566,7 +579,7 @@ a {
 
 .post-hero-subtitle {
   font-size: 0.98rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.5;
   max-width: 820px;
   margin: 0 auto 21px;
@@ -591,7 +604,7 @@ a {
 }
 
 .post-body-container {
-  max-width: 960px; /* Largura exata alinhando a foto e a caixa roxa */
+  max-width: 960px;
 }
 
 .post-featured-image {
@@ -618,9 +631,10 @@ a {
 }
 
 .post-content-purple-box p {
-  font-size: 1.02rem;
-  font-weight: 300;
-  line-height: 1.55;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin-bottom: 20px;
   color: var(--white);
 }
@@ -679,10 +693,6 @@ a {
   .post-content-purple-box {
     padding: 24px 22px;
   }
-
-  .post-content-purple-box p {
-    font-size: 0.92rem;
-  }
 }
 
 .footer-warning {
@@ -728,9 +738,9 @@ a {
 }
 
 .link-post {
-  text-decoration: none; /* Remove o sublinhado padrão dos links */
-  color: inherit; /* Mantém a cor original do texto (preto/cinza) */
-  display: block; /* Garante que o link ocupe o espaço correto na tela */
+  text-decoration: none;
+  color: inherit;
+  display: block;
 }
 
 /* ================= QUESTÕES DO CONSULTÓRIO ================= */
@@ -789,10 +799,11 @@ a {
 }
 
 .question-card p {
-  font-size: 1.08rem;
-  line-height: 1.48;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin-bottom: 18px;
-  font-weight: 300;
 }
 
 .card-btn-wrapper {
@@ -867,10 +878,12 @@ a {
 }
 
 .about-paragraphs p {
-  font-size: 1.08rem;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: #3b232e;
   margin-bottom: 21px;
-  line-height: 1.52;
 }
 
 .about-btn-wrapper {
@@ -970,9 +983,11 @@ a {
 }
 
 .history-text-col p {
-  font-size: 1.02rem;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: #3f2a34;
-  line-height: 1.48;
   margin-bottom: 18px;
 }
 
@@ -984,10 +999,11 @@ a {
 }
 
 .history-purple-card p {
-  font-size: 1.005rem;
-  line-height: 1.48;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin-bottom: 18px;
-  font-weight: 300;
 }
 
 .history-purple-card p:last-child {
@@ -1078,10 +1094,11 @@ a {
 }
 
 .formation-purple-box p {
-  font-size: 0.99rem;
-  line-height: 1.48;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin-bottom: 18px;
-  font-weight: 300;
 }
 
 .formation-purple-box p:last-child {
@@ -1100,17 +1117,19 @@ a {
 }
 
 .psico-anxiety-content p {
-  font-size: 1.08rem;
-  font-weight: 300;
-  line-height: 1.52;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin-bottom: 21px;
 }
 
 .psico-bullet-list {
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin: 21px 0 27px 30px;
-  font-size: 1.08rem;
-  font-weight: 300;
-  line-height: 1.65;
 }
 
 .psico-sense-section {
@@ -1140,16 +1159,18 @@ a {
 }
 
 .sense-list {
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin: 0 0 24px 24px;
-  font-size: 1.05rem;
-  font-weight: 300;
-  line-height: 1.65;
 }
 
 .sense-box p {
-  font-size: 1.05rem;
-  font-weight: 300;
-  line-height: 1.48;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin-bottom: 18px;
 }
 
@@ -1180,16 +1201,21 @@ a {
 }
 
 .help-intro {
-  font-size: 1.095rem;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: var(--text-dark);
   margin-bottom: 21px;
 }
 
 .help-bullet-list {
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin: 0 0 36px 27px;
-  font-size: 1.095rem;
   color: var(--text-dark);
-  line-height: 1.75;
 }
 
 .psico-method-section {
@@ -1204,9 +1230,10 @@ a {
 }
 
 .psico-method-content p {
-  font-size: 1.08rem;
-  font-weight: 300;
-  line-height: 1.52;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin-bottom: 21px;
 }
 
@@ -1221,17 +1248,22 @@ a {
 }
 
 .psico-change-content p {
-  font-size: 1.095rem;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: var(--text-dark);
   margin-bottom: 21px;
 }
 
 .check-list {
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   list-style: none;
   margin: 21px 0 30px 9px;
-  font-size: 1.095rem;
   color: var(--text-dark);
-  line-height: 1.8;
 }
 
 .change-closing {
@@ -1274,9 +1306,10 @@ a {
 }
 
 .faq-box p {
-  font-size: 0.99rem;
-  font-weight: 300;
-  line-height: 1.48;
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   margin-bottom: 12px;
   opacity: 0.95;
 }
@@ -1325,7 +1358,7 @@ a {
   display: block;
   border-radius: 6px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
-  background-color: #FAF5F0; /* Creme Papel nos balões */
+  background-color: #FAF5F0;
   border: 1.5px solid #8A1554;
 }
 
@@ -1386,7 +1419,7 @@ a {
 .blog-card-preview {
   display: flex;
   flex-direction: column;
-  background-color: #FAF5F0; /* Creme Papel */
+  background-color: #FAF5F0;
   box-shadow: -8px 8px 0px #E04F26;
 }
 
@@ -1426,10 +1459,11 @@ a {
 }
 
 .blog-card-excerpt {
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: var(--text-weight-base);
+  line-height: var(--text-line-height);
   color: var(--text-dark);
-  font-size: 0.975rem;
-  font-weight: 400;
-  line-height: 1.46;
   margin-bottom: 21px;
   padding: 0 21px;
 }
@@ -1724,6 +1758,12 @@ a {
 }
 
 @media (max-width: 768px) {
+  :root {
+    /* Tamanho padrão único para todo texto geral no celular */
+    --text-size-base: 0.95rem;
+    --text-line-height: 1.55;
+  }
+
   body {
     padding-top: 74px;
   }
@@ -1851,9 +1891,8 @@ a {
   }
 
   .about-container {
-    display: grid !important;
-    grid-template-columns: 54% 42% !important;
-    justify-content: space-between !important;
+    display: flex !important;
+    flex-direction: column !important;
     align-items: center !important;
     gap: 0 !important;
   }
@@ -1863,50 +1902,31 @@ a {
   }
 
   .script-greeting {
-    grid-column: 1 / -1 !important;
-    grid-row: 1 !important;
-    font-size: 2.5rem !important;
+    order: 1;
+    align-self: flex-start;
+    font-size: 3.2rem !important;
     margin-bottom: 6px !important;
   }
 
   .about-highlight-box {
-    grid-column: 1 / -1 !important;
-    grid-row: 2 !important;
+    order: 2;
     width: 100% !important;
-    padding: 10px 14px !important;
-    margin-bottom: 22px !important;
+    padding: 12px 16px !important;
+    margin-bottom: 24px !important;
     box-shadow: -7px 7px 0px var(--salmon-accent) !important;
   }
 
   .about-highlight-box h1,
   .about-highlight-box h2 {
-    font-size: 1.12rem !important;
-    line-height: 1.28 !important;
-  }
-
-  .about-paragraphs {
-    grid-column: 1 / 2 !important;
-    grid-row: 3 !important;
-    align-self: center !important;
-  }
-
-  .about-paragraphs p {
-    font-size: 0.78rem !important;
-    line-height: 1.42 !important;
-    margin-bottom: 14px !important;
-    text-align: left !important;
-  }
-
-  .about-paragraphs p:last-child {
-    margin-bottom: 0 !important;
+    font-size: 1.25rem !important;
+    line-height: 1.3 !important;
   }
 
   .about-image-wrapper {
-    grid-column: 2 / 3 !important;
-    grid-row: 3 !important;
+    order: 3;
     width: 100% !important;
-    align-self: center !important;
-    padding-right: 6px !important;
+    max-width: 260px !important;
+    margin: 0 auto 24px !important;
   }
 
   .about-photo-frame {
@@ -1915,17 +1935,24 @@ a {
     margin: 12px 0 !important;
   }
 
-  .about-btn-wrapper {
-    grid-column: 1 / -1 !important;
-    grid-row: 4 !important;
-    margin-top: 24px !important;
-    text-align: center !important;
+  .about-paragraphs {
+    order: 4;
+    width: 100% !important;
   }
 
-  .about-btn-wrapper .btn-outline-purple {
-    font-size: 0.82rem !important;
-    padding: 7px 22px !important;
-    width: auto !important;
+  .about-paragraphs p {
+    margin-bottom: 16px !important;
+    text-align: left !important;
+  }
+
+  .about-paragraphs p:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  .about-btn-wrapper {
+    order: 5;
+    margin-top: 24px !important;
+    text-align: center !important;
   }
 
   /* ================= SEÇÃO "UM POUQUINHO DA MINHA HISTÓRIA" NO CELULAR ================= */
@@ -1959,7 +1986,7 @@ a {
     grid-column: 1 / 2 !important;
     grid-row: 2 !important;
     align-self: center !important;
-    font-size: 0.95rem !important;
+    font-size: 1rem !important;
     line-height: 1.45 !important;
     margin-bottom: 0 !important;
     text-align: left !important;
@@ -1986,12 +2013,6 @@ a {
     grid-template-columns: 1fr !important;
     gap: 20px !important;
     margin-top: 24px !important;
-  }
-
-  .history-text-col p,
-  .history-purple-card p {
-    font-size: 0.88rem !important;
-    line-height: 1.5 !important;
   }
 
   /* Linha 4: Botão centralizado no final */
@@ -2044,18 +2065,13 @@ a {
     margin-bottom: 0 !important;
   }
 
-  /* Linha 2: Caixa roxa de texto abaixo da foto e do título */
+  /* Linha 2: Caixa de texto abaixo da foto e do título */
   .formation-purple-box {
     grid-column: 1 / -1 !important;
     grid-row: 2 !important;
     margin-top: 24px !important;
     margin-bottom: 24px !important;
     padding: 24px 22px !important;
-  }
-
-  .formation-purple-box p {
-    font-size: 0.88rem !important;
-    line-height: 1.5 !important;
   }
 
   /* Linha 3: Botão centralizado no final */
@@ -2072,7 +2088,7 @@ a {
   }
 
   .sense-grid {
-    display: contents; /* Libera a imagem para subir antes do título */
+    display: contents;
   }
 
   .sense-image-col {
@@ -2180,12 +2196,12 @@ a {
 /* ================= EFEITO FADE-IN DE CIMA PARA BAIXO NO SCROLL ================= */
 .reveal-item {
   opacity: 0;
-  transform: translateY(-30px); /* Começa 30px acima da posição original */
+  transform: translateY(-30px);
   transition: opacity 0.65s ease-out, transform 0.65s ease-out;
   will-change: opacity, transform;
 }
 
 .reveal-item.revealed {
   opacity: 1;
-  transform: translateY(0); /* Desce suavemente até encaixar no lugar */
+  transform: translateY(0);
 }
