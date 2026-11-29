@@ -1,16 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400;700&display=swap');
+
 /* ================= RESET E VARIÁVEIS DE COR ================= */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-@font-face {
-  font-family: 'fonte_logo';
-  src: url('fontes/fonte_logo.otf') format('opentype');  
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
 }
 
 :root {
@@ -212,7 +206,7 @@ a {
 }
 
 .script-name {
-  font-family: 'fonte_logo', cursive;
+  font-family: 'Qwitcher Grypen', cursive;
   font-size: 10rem;
   font-weight: 400;
   line-height: 0.8;
@@ -738,6 +732,7 @@ a {
   color: inherit; /* Mantém a cor original do texto (preto/cinza) */
   display: block; /* Garante que o link ocupe o espaço correto na tela */
 }
+
 /* ================= QUESTÕES DO CONSULTÓRIO ================= */
 .questions-section {
   background-color: var(--purple-main);
@@ -846,7 +841,7 @@ a {
 
 .script-greeting {
   display: block;
-  font-family: 'fonte_logo', cursive;
+  font-family: 'Qwitcher Grypen', cursive;
   color: var(--salmon-accent);
   font-size: 11rem;
   line-height: 0.95;
@@ -2070,7 +2065,7 @@ a {
     text-align: center !important;
   }
 
-/* ================= SEÇÃO "QUANDO A TERAPIA PODE..." NO CELULAR ================= */
+  /* ================= SEÇÃO "QUANDO A TERAPIA PODE..." NO CELULAR ================= */
   .psico-sense-section .container {
     display: flex;
     flex-direction: column;
@@ -2080,12 +2075,13 @@ a {
     display: contents; /* Libera a imagem para subir antes do título */
   }
 
-.sense-image-col {
+  .sense-image-col {
     order: 1;
     width: 100%;
     max-width: 340px;
     margin: 0 auto 24px;
   }
+
   .sense-title {
     order: 2;
     margin-bottom: 24px !important;
