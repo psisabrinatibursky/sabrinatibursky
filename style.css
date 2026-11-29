@@ -1606,7 +1606,7 @@ a {
   right: 33px;
   width: 81px;
   height: 81px;
-  background-color: #E04F26;
+  background-color: #25D366;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -1622,7 +1622,7 @@ a {
 
 .whatsapp-float:hover {
   transform: scale(1.08);
-  background-color: #C43E18;
+  background-color: #1EBE5D;
 }
 
 /* ================= TRAVA DE CONTRASTE: TEXTO BRANCO EM FUNDO VINHO ================= */
